@@ -200,3 +200,10 @@
 - 已推送2112947及v0.1.5，发布流水线 https://github.com/ruifan831/doonook_chinese_calendar/actions/runs/35303639833 成功。
 - PyPI正式wheel/sdist下载后SHA256一致，校验星历与NOTICE、无私有dotenv；wheel确认含预生成服务及6500 tokens详细提示。71项测试通过，独立测试数据库容器已删除。
 - 更新README、运维文档与当前摘要；未登录生产服务器、部署容器或写业务库。
+
+
+## 2026-12-16 · 工作区目录迁移
+
+[路径对照与验收](../../../docs/maintenance/2026-12-workspace-reorganization.md)。工作区入口为 `backend/doonook_chinese_calendar/`。独立仓库迁到主后端同级。Python 编译和本地隔离 PostgreSQL 在内的 71 项测试通过。未发布 Python 包。
+
+本轮目录调整在 `main` 做本地提交，范围和校验结果见工作区 `output/qa/workspace-layout-commits-20261216.json`。未推送或部署。

@@ -6,7 +6,7 @@
 - [项目指令](../AGENTS.md)
 - [当前状态与待部署事项](../.codex/context.md)
 - [任务日志](../.codex/task-log.md)
-- [工作区文档](../../docs/README.md)
-- [公共 SOP](../../sop/README.md)
+- [工作区文档](../../../docs/README.md)
+- [公共 SOP](../../../sop/README.md)
 
 - [预生成与查询解耦、后台进程部署](astro-prefetch.md)

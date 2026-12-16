@@ -5,7 +5,7 @@
 
 ## 启动入口
 
-开始任务前读取工作区 [AGENTS.md](../AGENTS.md)、[SOP 索引](../sop/README.md)
+开始任务前读取工作区 [AGENTS.md](../../AGENTS.md)、[SOP 索引](../../sop/README.md)
 并打开相关规范，然后读取 [项目文档](docs/README.md)、
 [当前上下文](.codex/context.md)、[最近日志](.codex/task-log.md)。
 独立打开项目且共享资料不可达时，定位原工作区
